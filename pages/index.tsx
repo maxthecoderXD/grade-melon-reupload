@@ -65,7 +65,7 @@ export default function Home({ client }: HomeProps) {
 	return (
 		<div className="text-left px-9 sm:px-12 md:px-24 lg:px-36 xl:px-48 py-5 md:py-10 overflow-hidden">
 			<Head>
-				<title>Grade Melon</title>
+				<title>Grade Melon (Reupload from Max)</title>
 			</Head>
 
 			<div className="grid max-w-screen-xl py-8 mx-auto lg:gap-8 xl:gap-0 lg:py-16 lg:grid-cols-12 lg:max-w-none lg:space-x-8 lg:items-center">
@@ -76,7 +76,7 @@ export default function Home({ client }: HomeProps) {
 						transition={{ duration: 0.5 }}
 						className="max-w-2xl mb-4 text-5xl font-bold tracking-tight leading-none md:text-5xl xl:text-6xl dark:text-white"
 					>
-						Grade Melon
+						Grade Melon (Reupload from Max)
 					</motion.h1>
 					<motion.p
 						initial={{ x: 0, opacity: 0 }}
